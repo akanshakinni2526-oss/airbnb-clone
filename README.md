@@ -136,4 +136,10 @@ Never upload your `.env` file or secret credentials to GitHub.
 
 ---
 
+## Screenshots
+
+### Homepage
+
+![StayNest Homepage](homepage.png)
+
 *StayNest – Find a place worth remembering.*
